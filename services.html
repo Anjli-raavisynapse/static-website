@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — RaaviSynapse</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">RaaviSynapse</a>
+      <button class="nav__toggle" aria-label="Toggle menu" onclick="document.querySelector('.nav__links').classList.toggle('open')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Our Services</h1>
+      <p>From discovery to delivery — everything your product needs to succeed in the market.</p>
+    </div>
+  </section>
+
+  <!-- Core Services -->
+  <section class="section">
+    <div class="container">
+      <div class="section__header">
+        <h2>Core Offerings</h2>
+        <p>We cover the full product lifecycle so you don't have to juggle multiple vendors.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:1.25rem;">
+
+        <div class="service-item">
+          <div class="service-item__icon">🎨</div>
+          <div>
+            <h3>Product Design &amp; UX</h3>
+            <p>We turn business requirements into intuitive, beautiful interfaces. Our design process is research-driven, iterative, and closely tied to engineering so designs are always buildable on schedule.</p>
+            <ul>
+              <li>User research &amp; interviews</li>
+              <li>Information architecture &amp; wireframing</li>
+              <li>High-fidelity UI design (Figma)</li>
+              <li>Usability testing &amp; accessibility audits</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-item__icon">💻</div>
+          <div>
+            <h3>Web Development</h3>
+            <p>Performant, accessible web applications built with modern frameworks. We default to React/Next.js on the frontend and Node.js, Python, or Go on the backend — but adapt to your stack.</p>
+            <ul>
+              <li>Single-page and multi-page applications</li>
+              <li>RESTful and GraphQL APIs</li>
+              <li>E-commerce &amp; payment integration</li>
+              <li>CMS integration (Contentful, Sanity, Strapi)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-item__icon">📱</div>
+          <div>
+            <h3>Mobile App Development</h3>
+            <p>Cross-platform apps for iOS and Android that feel native. We use React Native and Flutter to maximise code sharing without sacrificing performance or platform conventions.</p>
+            <ul>
+              <li>iOS &amp; Android (React Native / Flutter)</li>
+              <li>Offline-first architecture</li>
+              <li>Push notifications &amp; deep linking</li>
+              <li>App Store &amp; Play Store submission</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-item__icon">☁️</div>
+          <div>
+            <h3>Cloud &amp; DevOps</h3>
+            <p>Reliable infrastructure that scales automatically and deploys with confidence. We design cloud-native architectures on AWS, GCP, and Azure, and wire up CI/CD pipelines from day one.</p>
+            <ul>
+              <li>AWS / GCP / Azure architecture design</li>
+              <li>Kubernetes &amp; container orchestration</li>
+              <li>CI/CD pipelines (GitHub Actions, GitLab CI)</li>
+              <li>Infrastructure as Code (Terraform, Pulumi)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-item__icon">📊</div>
+          <div>
+            <h3>Data Engineering &amp; Analytics</h3>
+            <p>Turn raw data into actionable intelligence. We build data pipelines, warehouses, and dashboards that give your team a single source of truth.</p>
+            <ul>
+              <li>ETL / ELT pipeline development</li>
+              <li>Data warehouse design (BigQuery, Snowflake, Redshift)</li>
+              <li>BI dashboards (Looker, Metabase, Tableau)</li>
+              <li>Machine learning model deployment</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <div class="service-item__icon">🔐</div>
+          <div>
+            <h3>Security &amp; Compliance</h3>
+            <p>Security built in, not bolted on. We audit existing codebases, run penetration tests, and guide teams through SOC 2, HIPAA, and GDPR compliance programmes.</p>
+            <ul>
+              <li>Security code reviews &amp; audits</li>
+              <li>Penetration testing (web, API, mobile)</li>
+              <li>SOC 2 / HIPAA / GDPR advisory</li>
+              <li>Incident response planning</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__header">
+        <h2>How We Work</h2>
+        <p>A straightforward process designed to reduce risk and get value to your users fast.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="position:relative;">
+          <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:1.5rem;font-weight:800;color:var(--border);">01</div>
+          <div class="card__icon">🔍</div>
+          <h3>Discovery</h3>
+          <p>We kick off with a deep-dive into your business goals, users, and technical landscape to define scope and success metrics.</p>
+        </div>
+        <div class="card" style="position:relative;">
+          <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:1.5rem;font-weight:800;color:var(--border);">02</div>
+          <div class="card__icon">🗺️</div>
+          <h3>Planning</h3>
+          <p>We produce a detailed roadmap, architecture plan, and sprint schedule — reviewed and signed off by your team before we write a line of code.</p>
+        </div>
+        <div class="card" style="position:relative;">
+          <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:1.5rem;font-weight:800;color:var(--border);">03</div>
+          <div class="card__icon">🏗️</div>
+          <h3>Build</h3>
+          <p>Two-week sprints with demos every cycle. You see real, working software throughout — not just at the end.</p>
+        </div>
+        <div class="card" style="position:relative;">
+          <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:1.5rem;font-weight:800;color:var(--border);">04</div>
+          <div class="card__icon">✅</div>
+          <h3>QA &amp; Review</h3>
+          <p>Automated testing, manual QA, security scanning, and performance profiling before anything reaches your users.</p>
+        </div>
+        <div class="card" style="position:relative;">
+          <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:1.5rem;font-weight:800;color:var(--border);">05</div>
+          <div class="card__icon">🚀</div>
+          <h3>Launch</h3>
+          <p>Blue-green deployments, feature flags, and a monitored rollout so launch day is boring — in the best possible way.</p>
+        </div>
+        <div class="card" style="position:relative;">
+          <div style="position:absolute;top:1.25rem;right:1.25rem;font-size:1.5rem;font-weight:800;color:var(--border);">06</div>
+          <div class="card__icon">📈</div>
+          <h3>Support &amp; Grow</h3>
+          <p>Post-launch monitoring, on-call support, and ongoing iteration based on real user data and feedback.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing tiers -->
+  <section class="section">
+    <div class="container">
+      <div class="section__header">
+        <h2>Engagement Models</h2>
+        <p>Flexible arrangements that fit your project size and team structure.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card" style="border-top:3px solid var(--border);">
+          <h3>Project-Based</h3>
+          <p style="margin-top:0.5rem;color:var(--muted);">Fixed scope, fixed timeline, fixed price. Ideal for well-defined projects where predictability matters most.</p>
+          <ul style="margin-top:1rem;padding-left:1.1rem;color:var(--muted);font-size:0.9rem;display:flex;flex-direction:column;gap:0.4rem;">
+            <li>Discovery &amp; scoping workshop</li>
+            <li>Dedicated project team</li>
+            <li>Weekly progress reports</li>
+            <li>30-day post-launch support</li>
+          </ul>
+        </div>
+        <div class="card" style="border-top:3px solid var(--brand);">
+          <span class="badge" style="margin-bottom:0.75rem;display:inline-block;">Most Popular</span>
+          <h3>Dedicated Team</h3>
+          <p style="margin-top:0.5rem;color:var(--muted);">A full-time, embedded squad that works as an extension of your team. Perfect for ongoing product development.</p>
+          <ul style="margin-top:1rem;padding-left:1.1rem;color:var(--muted);font-size:0.9rem;display:flex;flex-direction:column;gap:0.4rem;">
+            <li>Engineers + designer + PM</li>
+            <li>Direct Slack integration</li>
+            <li>Sprint planning &amp; retrospectives</li>
+            <li>Monthly performance reviews</li>
+          </ul>
+        </div>
+        <div class="card" style="border-top:3px solid var(--border);">
+          <h3>Staff Augmentation</h3>
+          <p style="margin-top:0.5rem;color:var(--muted);">Individual engineers who slot into your existing team and processes. Great for filling a specific skill gap quickly.</p>
+          <ul style="margin-top:1rem;padding-left:1.1rem;color:var(--muted);font-size:0.9rem;display:flex;flex-direction:column;gap:0.4rem;">
+            <li>Vetted senior engineers</li>
+            <li>Works in your toolchain</li>
+            <li>Flexible start dates</li>
+            <li>Easy scale up/down</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <h2>Not Sure Which Model Fits?</h2>
+      <p>Book a free 30-minute call and we'll help you figure out the right approach for your project.</p>
+      <a href="contact.html" class="btn btn--primary">Book a Free Call</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div>
+        <div class="footer__brand">RaaviSynapse</div>
+        <p class="footer__desc">Technology partner for forward-thinking companies. We design, build, and scale digital products that matter.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Web Development</a></li>
+          <li><a href="services.html">Mobile Apps</a></li>
+          <li><a href="services.html">Cloud &amp; DevOps</a></li>
+          <li><a href="services.html">Data &amp; Analytics</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@raavisynapse.com">hello@raavisynapse.com</a></li>
+          <li><a href="tel:+15551234567">+1 (555) 123-4567</a></li>
+          <li><a href="contact.html">San Francisco, CA</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>&copy; 2026 RaaviSynapse. All rights reserved.</span>
+      <span>Built with care by the RaaviSynapse team.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
